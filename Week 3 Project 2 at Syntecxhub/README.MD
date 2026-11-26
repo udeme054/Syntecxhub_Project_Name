@@ -1,4 +1,4 @@
-# HR Analytics: Employee Attrition Dashboard (Power BI)
+# HR Analytics: Employee Attrition Dashboard
 
 ## Table of Contents
 1. [Project Title](#hr-analytics-employee-attrition-dashboard-power-bi)
