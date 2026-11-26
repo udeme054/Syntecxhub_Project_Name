@@ -8,7 +8,7 @@
 5. [Dataset Description](#dataset-description)
 6. [DAX Measures Used](#dax-measures-used)
 7. [Tools Used](#tools-used)
-8. [Data Cleaning Process](#data-cleaning-process)
+8. [Data Cleaning Process](#data-cleaning-process) 
 9. [KPIs](#kpis)
 10. [Visualizations Created](#visualizations-created)
 11. [Key Findings](#key-findings)
