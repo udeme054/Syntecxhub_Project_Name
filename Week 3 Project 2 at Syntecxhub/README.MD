@@ -141,7 +141,7 @@ The company has a **16.08% attrition rate (238 of 1,480 employees)**. Leavers ar
 ## Author
 **Udeme Jackson**
 Data Analyst
-[LinkedIn](https://lnkd.in/p/e2hVRjJt) | [GitHub](https://github.com/udeme054/Syntecxhub_Project_Name/edit/main/Week%203%20Project%202%20at%20Syntecxhub/README.MD) | [Email](udemejackson2016@gmail.com)
+[LinkedIn](www.linkedin.com/in/udeme-jackson-0a0887144) | [GitHub](https://github.com/udeme054/Syntecxhub_Project_Name/edit/main/Week%203%20Project%202%20at%20Syntecxhub/README.MD) | [Email](udemejackson2016@gmail.com)
 
 ## How to run/view the project
 1.Dashboard: Open the dashboard file in the week 3 project 2 at syntecxhub folder to interact with the visualization
